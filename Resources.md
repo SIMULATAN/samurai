@@ -1,0 +1,1 @@
+This Folder contains different website & resource links. They are usually referenced from the domain-specific knowledge page.
