@@ -2,7 +2,7 @@ Hacky Installation: [[Resources/YouTube/CTMadModz/hardtop installation]]
 Rally Top: [[Resources/YouTube/Dr. DansGarage/Rally Tops Hard Top]]
 
 ![[Body Styles/soft-top-hardware-fixlife.png]]
-Source: [[Resources/YouTube/FixLife/Soft Top installation]]
+Source: [[Resources/YouTube/FixLife/Soft Top installation (v1)]]
 The highlighted “mounting bar” for the is simply screwed down. The buttons are on the outside of the body - all Samurais are slimmer starting from that ledge.
 As far as I can tell, the Hard Top will only make contact with the patch the “mounting bar” is on, being unaffected by the buttons.
 Shown (but not highlighted) is the piece (presumably) screwed to the body bar. The soft top is squished between it and the piece.
